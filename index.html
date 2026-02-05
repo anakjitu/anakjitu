@@ -1,0 +1,1263 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" charset="UTF-8">
+    <title></title>
+    <meta name="description" content=""/>
+    <meta name="keywords" content=""/>
+    <link rel="canonical" href="https:/anakjitu.com"/>
+    
+    
+    <meta property="og:title" content="" />
+    <meta property="og:description" content="" />
+    <meta property="og:url" content="https:/anakjitu.com" />
+    <meta name="categories" content="website" />
+    <meta name="copyright" content="ANAKJITU">
+    <meta name="robots" content="index, follow">
+    <meta name="rating" content="general">
+    <meta name="geo.region" content="ID">
+    <meta name="geo.country" content="ID">
+    <meta name="language" content="id-ID">
+    <meta name="distribution" content="global">
+    <meta name="geo.placename" content="Indonesia">
+    <meta name="author" content="ANAKJITU">
+    <meta name="publisher" content="ANAKJITU">
+    <meta property="og:type" content="Website">
+    <meta property="og:site_name" content="ANAKJITU">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="https://anakjitu.dataklmsad903.site/vendor/fontawesome-free/css/all.min.css" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link rel="stylesheet" href="https://anakjitu.dataklmsad903.site/vendor/bootstrap/3.3.7/css/bootstrap.min.css" type="text/css">
+    <link rel="preload" href="https://anakjitu.dataklmsad903.site/css/Open24DisplaySt.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://anakjitu.dataklmsad903.site/css/Teko-SemiBold.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="https://anakjitu.dataklmsad903.site/css/Poppins-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+
+
+    <style>
+        @font-face {
+            font-family: Open24DisplaySt;
+            src: url(/css/Open24DisplaySt.woff2);
+        }
+        @font-face {
+            font-family: Teko-SemiBold;
+            src: url(/css/Teko-SemiBold.ttf);
+        }
+        @font-face {
+            font-family: Poppins-Regular;
+            src: url(/css/Poppins-Regular.ttf);
+        }
+        body {
+            margin: 0 auto;
+            color: #fff;
+        }
+        .form-control {
+            background-color: #3A0032;
+            border-color: #707070;
+            -moz-appearance: none;
+            -webkit-appearance: none;
+            color: #fff;
+        }
+        #right-column.active {
+            right: 0;
+            visibility: visible;
+        }
+        #right-column {
+            overflow: auto;
+        }
+        #right-column {
+            width: 60%;
+            visibility: hidden;
+            height: 100%;
+            background-color: #821060;
+            position: fixed;
+            top: 0;
+            z-index: 1049;
+            transition: all 0.5s;
+            right: -500px;
+            text-transform: capitalize;
+            font-size: 14px;
+        }
+        .closebtn{
+            color: #fff;
+            position: absolute;
+            top: 0;
+            right: 9px;
+            padding: 1px 5px;
+            z-index: 3;
+            font-size: 33px;
+        }
+        .overlay.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        .show {
+            display: block !important;
+        }
+        .overlay {
+            position: fixed;
+            opacity: 0;
+            visibility: hidden;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 21;
+            -webkit-transition: all 0.5s ease-in-out;
+            -moz-transition: all 0.5s ease-in-out;
+            -o-transition: all 0.5s ease-in-out;
+            -ms-transition: all 0.5s ease-in-out;
+            transition-timing-function: ease;
+        }
+        .active-menu-scroll{
+            position: sticky;
+            top: 50px;
+            background-color: #821060;
+            z-index: 1;
+        }
+        #progressive_jackpot {
+            font-family: Open24DisplaySt;
+            font-size: 32px;
+            margin: auto auto auto 0;
+        }
+        .main-menu-outer-container {
+            display: flex;
+            z-index: 3;
+        }
+        .main-menu-outer-container>i{
+            color:#fff;
+            display:flex;
+            align-items:center;
+            padding:0 3px;
+            top:0
+        }
+        .main-menu-outer-container>main{
+            margin:0;
+            display:flex;
+            overflow:auto;
+        }
+        .main-menu-outer-container>main>a:first-child{
+            margin-left:auto
+        }
+        .main-menu-outer-container>main>a:last-child{
+            margin-right:auto
+        }
+        .main-menu-outer-container>main>a{
+            display:block;
+            white-space:nowrap;
+            padding:10px 0;
+            font-size:11px;
+            text-align:center;
+            text-transform:uppercase;
+            color:#fff
+        }
+        .main-menu-outer-container>main>div:first-child{
+            margin-left:auto
+        }
+        .main-menu-outer-container>main>div:last-child{
+            margin-right:auto
+        }
+        .main-menu-outer-container>main>div{
+            display:block;
+            white-space:nowrap;
+            padding:10px 0;
+            font-size:11px;
+            text-align:center;
+            color:#fff
+        }
+        .main-menu-outer-container>main>a>img{
+            display:block;
+            width:25px;
+            margin:10px auto
+        }
+        .hot-games-bounce {
+            animation-name: hot-games-bounce;
+            animation-timing-function: ease;
+        }
+        @keyframes  hot-games-bounce {
+            0% {
+                transform: scale(1, 1) translateY(0);
+            }
+            10% {
+                transform: scale(1.1, .9) translateY(0);
+            }
+            30% {
+                transform: scale(.9, 1.1) translateY(-2px);
+            }
+            50% {
+                transform: scale(1, 1) translateY(0);
+            }
+            100% {
+                transform: scale(1, 1) translateY(0);
+            }
+        }
+    </style>
+        <style>
+        .form-control[readonly] {
+            background-color: #3A0032;
+            border-color: #707070;
+            -moz-appearance: none;
+            -webkit-appearance: none;
+            color: #fff;
+        }
+
+        .select_box:after {
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 6px solid #fff;
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            content: "";
+        }
+    </style>
+</head>
+<body style="background-color: #821060;">
+<div class="overlay"></div>
+<div style="height: 50px; position: fixed; top: 0; z-index: 20; background-color: #3A0032; width: 100%; box-shadow: rgb(0 0 0 / 50%) 0 6px 6px -6px;">
+    <table width="90%" style="margin: 0 auto;">
+        <tbody>
+        <tr style="display: flex; height: 50px;">
+            <td style="width: 80px;">
+                <a href="https://anakjitu.net/mobile?ref_id=3f8bfde3">
+                                            <img src="https://anakjitu.dataklmsad903.site/images/setting-logo/1/zpNiUvEEJNudPRbw.png" alt="ANAKJITU" style="height: 50px;">
+                                    </a>
+            </td>
+
+            <td id="open-right" style="margin: auto 0 auto auto;">
+                <img src="https://anakjitu.dataklmsad902.site/asset/images/menu.png?s=31282bdc963e0d850a29e5e0cef051ff" alt="side menu" style="width: 26px;">
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+
+<div style="margin-top: 50px;">
+        <div style="padding: 20px 0; background-color: #821060;">
+        <div
+            style="width: 90%; margin: 0 auto 10px auto; color: #00D3FE; font-family: Teko-SemiBold; text-align: center; font-size: 24px;">
+            DAFTAR AKUN
+        </div>
+
+                <form method="post" action="https://anakjitu.net/mobile/daftar-submit?is_register=1"
+            class="form-register" style="width: 85%; margin: 0 auto;">
+            <input type="hidden" name="_token" value="">
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                Username
+            </div>
+            <div style="margin-bottom: 12px;">
+                <input type="text" name="username" class="form-control" placeholder="Username">
+                <div class="error-username" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-username" style="margin-top: 6px;"></div>
+            </div>
+
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                Password
+            </div>
+            <div style="margin-bottom: 12px;">
+                <input type="password" name="password" class="form-control" placeholder="Password">
+                <div class="error-password" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-password" style="margin-top: 6px;"></div>
+            </div>
+
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                Konfirmasi Password
+            </div>
+            <div style="margin-bottom: 12px;">
+                <input type="password" name="password_confirm" class="form-control" placeholder="Konfirmasi Password">
+                <div class="error-password_confirm" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-password_confirm" style="margin-top: 6px;"></div>
+            </div>
+
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                Email <span style="color: #888; font-size: 11px;">(Opsional)</span>
+            </div>
+            <div style="margin-bottom: 12px;">
+                <input type="email" name="email" id="email" class="form-control" placeholder="Email (Opsional)">
+                <div class="error-email" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-email" style="margin-top: 6px;"></div>
+            </div>
+
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                No. Handphone
+            </div>
+            <div style="margin-bottom: 12px;">
+                <input type="tel" name="phone" class="form-control" placeholder="Telepon">
+                <div class="error-phone" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-phone" style="margin-top: 6px;"></div>
+            </div>
+
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                Pilih Bank
+            </div>
+            <div class="select_box" style="margin-bottom: 12px; position: relative;">
+                <select name="bank_lists_id" class="form-control">
+                    <option value="">Pilih Bank</option>
+                                                                        <option value="1">BCA</option>
+                                                    <option value="2">BNI</option>
+                                                    <option value="3">BRI</option>
+                                                    <option value="4">CIMB</option>
+                                                    <option value="5">Mandiri</option>
+                                                    <option value="6">Danamon</option>
+                                                    <option value="7">OVO</option>
+                                                    <option value="8">GOPAY</option>
+                                                    <option value="9">DANA</option>
+                                                    <option value="10">LINKAJA</option>
+                                                            </select>
+                <div class="error-bank_lists_id" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-bank_lists_id" style="margin-top: 6px;"></div>
+            </div>
+
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                No. Rekening
+            </div>
+            <div style="margin-bottom: 12px;">
+                <input type="tel" name="bank_account_number" class="form-control" placeholder="No. Rekening">
+                <div class="error-bank_account_number" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-bank-account" style="margin-top: 6px;"></div>
+            </div>
+
+            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                Nama Rekening
+            </div>
+            <div style="margin-bottom: 12px;">
+                <input type="text" name="bank_account_name" class="form-control" placeholder="Nama Rekening">
+                <div class="error-bank_account_name" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                <div class="validation-bank_account_name" style="margin-top: 6px;"></div>
+            </div>
+
+                            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                    Referral
+                </div>
+                <div style="margin-bottom: 12px;">
+                    <input type="text" name="referral" class="form-control" placeholder="Referral"
+                        value="3f8bfde3" readonly>
+                </div>
+            
+                            <div style="opacity: 0.66; font-size: 13px; margin-bottom: 4px;">
+                    Kode Verifikasi
+                </div>
+                <div style="margin-bottom: 12px;">
+                    <div style="display: flex;">
+                        <div style="margin-right: 8px;"><input type="text" name="captcha" class="form-control"
+                                placeholder="Kode Verifikasi"></div>
+                        <img src="https://anakjitu.net/captcha/mobile?RiWvpEU3" onclick="this.src='/captcha/mobile?'+Math.random()"
+                            id="captchaCode" alt="" class="captcha" style="margin: auto 0;">
+                        <a rel="nofollow" href="javascript:;" class="refresh-captcha"
+                            onclick="document.getElementById('captchaCode').src='/captcha/mobile?'+Math.random()"
+                            style="margin: auto;"><i class="fas fa-sync-alt"
+                                style="color: #fff; font-size: 20px;"></i></a>
+                    </div>
+                    <div class="error-captcha" style="color: red; font-size: 13px; margin-top: 6px;"></div>
+                </div>
+            
+            <div style="margin-top: 20px;">
+                <input type="hidden" name="is_captcha" value="1">
+                <input type="submit" class="btn btn-primary submit" value="Daftar"
+                    style="background-color: #00D3FE; color: #fff; border: 0; width: 100%; font-weight: bold; border-radius: 25px; padding: 10px 0;">
+            </div>
+        </form>
+
+        <div style="margin: 20px auto 0 auto; text-align: center;">
+            <div style="opacity: 0.78; font-size: 13px;">Sudah punya akun?</div>
+            <a href="https://anakjitu.net/mobile/masuk?ref_id=3f8bfde3"
+                style="color: #FEC900; font-weight: bold;">
+                <u>Masuk disini</u>
+            </a>
+        </div>
+    </div>
+                <div class="footer-bg" style="background:url(https://anakjitu.dataklmsad902.site/asset/images/footer-mobile.jpg?s=207e20a4ebeea32bb4cc6c595462e443); position: relative; background-size: 100% auto; width: 100%; background-repeat: repeat; background-position: top; padding: 20px 0; color: #fff;">
+    <div style="margin-left: 15px; position: relative; z-index: 2;">
+        Bekerja sama dengan BANK :
+
+        <ul style="list-style-type: none; padding: 15px 0 0 0; margin-bottom: 30px; display: flex; flex-wrap: wrap; text-align: center;">
+                                                <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/1/kZBopLCEpkMcnNUG.png?s=e58a4acdd06b8679116b5aede480d4c4" alt="BCA" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/2/fJTpRY8VrsyqCi5y.png?s=e6cd4dccfb269d6c0fec7d46f1be790b" alt="BNI" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/3/RLDwW4ySeDwxE3gN.png?s=8d801c5831d88f831033f6cc393d4432" alt="BRI" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/4/9DN8bAZ1frzKLE15.png?s=cf9e2953c31d80bb077007a7415d6356" alt="CIMB" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/5/eAVGU0EQed7xIY8J.png?s=3ca159caa75efb6a17369b52088225ab" alt="Mandiri" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/6/7hARDM09HCOpf3El.png?s=d83f36e603638b9d512b40c252c47bc6" alt="Danamon" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/7/LmTglOkYLFWwZHnq.png?s=0ea8388ffaa0fe0c72ac847ebe417dbb" alt="OVO" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/8/m40hPrXLGVm1fxQK.png?s=7afb9ed8c9a5a538dcc8eee3a36bc851" alt="GOPAY" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/9/9OTWStYxd4roVlcV.png?s=6de6d10a57241906ec5f1be19b8a35f1" alt="DANA" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://anakjitu.dataklmsad902.site/images/bank-list/10/BIXb3jI5jx0PtFHb.png?s=30b979fc9a9632d773122c7aba5d4760" alt="LINKAJA" style="width: 70%;">
+                        </div>
+                    </li>
+                                    </ul>
+
+        Bekerja sama dengan PROVIDER :
+
+        <ul style="list-style-type: none; padding: 15px 0 0 0; margin-bottom: 30px; display: flex; flex-wrap: wrap; text-align: center;">
+                                                <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/1/hP4uaW1j9K2AlyVv.png?s=0c1a06e119b58acd698ef1091217d552" alt="Pragmatic" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/2/w9D4o4hXE6Ffxkct.png?s=0d3f7c6effc1f0253f6e2c444b7f90cb" alt="Pg Soft" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/3/Qn9ydbba5HAHVpqt.png?s=692de7725be24ba4808127c6bfad7b9b" alt="Joker" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/4/STgyifWgfxZX8Xdd.png?s=8291d155fe1d0f7acee296fc3cec543e" alt="Habanero" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/5/7NyF4s7qBEfZdzYv.png?s=45219c72f2c9f28f53053a776c704497" alt="Spade Gaming" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/6/4qvaCEyPoRKnSoRK.png?s=cc0473fc85f555b7bfad7b552ea4105a" alt="Play&#039;n Go" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/8/qVj2pc4tq5jNTETa.png?s=1f2d4b59d3451cf46899c2e5c69fb208" alt="JiLi" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/9/2bxUoiMZiTUWITao.png?s=d0c04275e5cb677cc6e78efd1f583651" alt="Naga" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/10/oRI9UH3PqlrVdkrc.png?s=d76ce8d95ac4aa522adc4367a9a94e3a" alt="CQ9" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/11/hU7lEGuKZbz9OLTP.png?s=b46f90dd4c4761cf1a292cc16719a46b" alt="SA Gaming" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/12/ApAdJUPi82CnZTCY.png?s=8ec2da22891b85e71a18b776af3a503b" alt="Saba" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/13/TIHHJatZGX0j0E7O.png?s=fa3e860d0ce82599df6938a010f1628f" alt="Sbobet" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/14/PCIJfHBobXU23DYh.png?s=3a63f875acee16a8ef21c9bcaffe81ff" alt="Evo Gaming" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/15/z3JBuC9gdC8YRGi5.png?s=90fed7dc3a7804421e6c655d38f3d99e" alt="Red Tiger" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/16/qKNOBHGMC3Wg7dUY.png?s=8a57964852006387eb6c7cf26f1fb82b" alt="NetEnt" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/17/kFdpl9SeA38NdO7f.png?s=d01692b4234fe3f2985f293e266606c6" alt="BTG" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/18/8txgJayRQEb6bL12.png?s=669b1d10d409f465fda22de247387347" alt="Cock Fighting" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/19/BOPxvOvQoOweFna3.png?s=a084849a081d7af4377a2c9e3aaff912" alt="WM" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/20/EpMjjKkesBhNT5lI.png?s=7e087d13f401388c577bdde1f023cdda" alt="YeeBet" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/21/gmmomXzsKnwrcfOJ.png?s=267e1c0142870f9858060b40ac73b5a9" alt="Sexy Gaming" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/22/YMB5vRqv4ay7ACM5.png?s=6670c3845f2da1827a55ae1bfa2462f6" alt="Pinnacle" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/23/YpMisNvksbUZnl9M.png?s=3aba401d3b2c42468147d54f3be11003" alt="UG Gaming" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/24/OxRGZisxBcqAj8eM.png?s=49da75707fdd923721f606337fd4c28f" alt="No Limit City" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/25/TS5Hs0Er3bKNf1Gm.png?s=4dbe1468ccec4383f16da320a5819a24" alt="AG Gaming" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/26/YhxpfaUCngU9U9zA.png?s=ef4e33962413316e2636f1b9c752c97a" alt="WM Slot" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/27/p7g9ot1imVr9V8ei.png?s=481bfbc292f112106c975ca6ab583900" alt="CMD" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/28/wbqQE1MyfQYM6gIG.png?s=10d52b5156314fe9fcfde983e7704d32" alt="WE" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/29/4Q4HAv8VBYlUHAjZ.png?s=fb6b8024aec84e0d49d5dc459a1130c2" alt="FaChai" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/30/3TxQyknwmOKq4aUq.png?s=ed76e8f72a750ca326cc15f20330a8d9" alt="Rich88" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/31/NQLOXaCrM298SxMK.png?s=92b1908c8bd6fb4a121a9061208a6696" alt="MicroGaming" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/32/lvQoNDpqIVWb0zas.png?s=12c66a843ce48436e387f3255d2dcd9f" alt="Fast Spin" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/33/fnDYskKRsM11p1Uf.png?s=8ef6d92181c72c61223f18c53c925711" alt="PlayTech" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/34/ECNzxNfUvkFm4fci.png?s=ed0849f8c5261b233b51afae96f1609b" alt="Besoft" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/35/DPmzuCH2rQlEDfqa.png?s=8c89e3800cdf86711f4eea6475553294" alt="Yggdrasil" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/36/gQsHrMWuWIn6Jkwd.png?s=f1f892d7f39f91d3dd064087aa7febca" alt="Relax" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/37/PcM0ND3RJmzOwkyM.png?s=5479cd9954b747414f0c5d39c18cfff5" alt="Hacksaw" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/38/JMWGAwRJouC2hmH6.png?s=e405cc4886eebb07f0ce0214d39d3ad1" alt="GG Soft" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/39/74ZBKh8MDK95Svyz.png?s=a70a33f06abff9d752118be74503c0a3" alt="Cosmo Play" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/40/3Pdd3p0buI0XufpC.png?s=a6a8a7d8cb2568b5931895aa4056058a" alt="Mikiworld" style="width: 70%;">
+                        </div>
+                    </li>
+                                    <li style="display: inline-block; width: 33%; padding: 0 8px 0 0; margin-bottom: 6px;">
+                        <div style="padding: 2px 4%; border: 1px solid #00D3FE; border-radius: 4px;">
+                            <img src="https://onelive.dataklmsad902.site/images/provider/41/v873IoL2xC1dKBVt.png?s=5a1939b1bafb9ed53e879a4b5d9af4e5" alt="Slot4d" style="width: 70%;">
+                        </div>
+                    </li>
+                                    </ul>
+    </div>
+
+    <footer>
+        <div style="width: 100%; padding: 0 15px; position: relative; z-index: 2;">
+                                                
+                                    </div>
+
+        <div style="font-weight: bold; color: #fff; text-align: center; padding: 35px 20px 70px 20px; position: relative; z-index: 2;">
+            <h1 style="font-size: 15px; margin-top: 0;">©2026 ANAKJITU. All rights reserved | 18+</h1>
+        </div>
+    </footer>
+</div>
+
+<div id="right-column">
+    <div class="closebtn">×</div>
+    <div style="padding: 50px 20px 30px 20px; border-bottom: 2px solid #fff;">
+        <form action="https://anakjitu.net/mobile/masuk-submit?ref_id=3f8bfde3" method="post">
+            <input type="hidden" name="_token" value="lgY1lyhx3jF2RDWQa2rmUBlI3hJmVCGkJ9L4MnS6">
+            <div style="position: relative;">
+                <img src="https://anakjitu.dataklmsad902.site/asset/images/username.png?s=71f0a449310b58e9aa30e8f9829fc5aa" alt="username" style="position: absolute; top: 10px; left: 15px; height: 18px; width: 18px; margin: 0;">
+                <input type="text" name="username" placeholder="Username" style="background-color: transparent; color: #fff; border: 1px solid #fff; width: 100%; border-radius: 5px; padding: 8px 15px 8px 40px; margin-bottom: 10px;">
+            </div>
+            <div style="position: relative;">
+                <img src="https://anakjitu.dataklmsad902.site/asset/images/password.png?s=6b295fcc9539876a60a57fa9d43edf30" alt="password" style="position: absolute; top: 10px; left: 15px; height: 18px; width: 18px; margin: 0;">
+                <input type="password" name="password" placeholder="Password" style="background-color: transparent; color: #fff; border: 1px solid #fff; width: 100%; border-radius: 5px; padding: 8px 15px 8px 40px; margin-bottom: 10px;">
+            </div>
+            <div style="display: flex; margin-top: 10px;">
+                <input type="submit" value="MASUK" style="color: #fff; border: 1px solid #fff; border-radius: 20px; width: 50%; background-color: transparent; margin-right: 10px; padding: 3px 0;">
+                <a href="https://anakjitu.net/mobile/daftar?ref_id=3f8bfde3" style="color: #fff; border-radius: 20px; width: 50%; background-color: #00D3FE; text-align: center; padding: 4px 0;">
+                    DAFTAR
+                </a>
+            </div>
+        </form>
+    </div>
+
+    <div style="padding: 20px 20px 0 20px;">
+        <a href="https://anakjitu.net/mobile/buku-mimpi?ref_id=3f8bfde3" style="display: flex; color: #fff;">
+            <img src="https://anakjitu.dataklmsad902.site/asset/images/book-blue.png?s=4b63e5dcbd9f23f453628e7f6168b49d" alt="buku mimpi" style="width: 24px;">
+            <div style="margin: auto 8px;">
+                Buku Mimpi
+            </div>
+        </a>
+    </div>
+
+    <div style="padding: 20px;">
+        <a href="https://anakjitu.net/desktop/ganti-mode?ref_id=3f8bfde3" style="display: flex; color: #fff;">
+            <img src="https://anakjitu.dataklmsad902.site/asset/images/desktop.png?s=67524e16dabd9ff93e80311416a307d2" alt="desktop" style="width: 24px;">
+            <div style="margin: auto 8px;">
+                Versi Desktop
+            </div>
+        </a>
+    </div>
+</div>
+
+<div style="background-color: #0E0E0E; position: fixed; z-index: 5; bottom: 0; width: 100%; padding: 8px 0; box-shadow: rgb(0 0 0 / 50%) 0 -6px 6px -6px;">
+    <table width="100%" style="font-size: 12px;">
+        <tbody>
+        <tr>
+            <td style="text-align: center; width: 20%;">
+                <a href="https://anakjitu.net/mobile?ref_id=3f8bfde3">
+                    <img src="https://anakjitu.dataklmsad902.site/asset/images/menu-1.png?s=ea5390a79c7662d114416e2e72080c8c" alt="home" style="width: 27px;">
+                    <div style="color: #00D3FE; margin-top: 2px;">Beranda</div>
+                </a>
+            </td>
+            <td style="text-align: center; width: 20%;">
+                <a href="https://anakjitu.net/mobile/slot-rtp/1?ref_id=3f8bfde3">
+                    <img src="https://anakjitu.dataklmsad902.site/asset/images/menu-2.png?s=80aab44edacffa2f8d2089decfd89a64" alt="rtp" style="width: 27px;">
+                    <div style="color: #00D3FE; margin-top: 2px;">RTP</div>
+                </a>
+            </td>
+            <td style="text-align: center; width: 20%; position: relative;">
+                <a href="https://anakjitu.net/mobile/masuk?ref_id=3f8bfde3" style="position: absolute; transform: translate(50%, 0); right: 50%; bottom: 0;">
+                    <img src="https://anakjitu.dataklmsad902.site/asset/images/menu-3.png?s=0cfd17139a0cb284fa1cfced95fa8108" alt="masuk" style="background-color: #000; width: 48px; border-radius: 50%;">
+                    <div style="color: #00D3FE; margin-top: 2px;">Masuk</div>
+                </a>
+            </td>
+            <td style="text-align: center; width: 20%;">
+                <a href="https://anakjitu.net/mobile/promo?ref_id=3f8bfde3">
+                    <img src="https://anakjitu.dataklmsad902.site/asset/images/menu-4.png?s=480315067fa1ce583c60094d4f2f7eb8" alt="promo" style="width: 27px;">
+                    <div style="color: #00D3FE; margin-top: 2px;">Promo</div>
+                </a>
+            </td>
+            <td style="text-align: center; width: 20%;">
+                <a href="https://anakjitu.net/mobile/sosmed?ref_id=3f8bfde3">
+                    <img src="https://anakjitu.dataklmsad902.site/asset/images/menu-5.png?s=46472c1cf1d4eeded053e05496a93ae9" alt="chat" style="width: 27px;">
+                    <div style="color: #00D3FE; margin-top: 2px;">Hubungi</div>
+                </a>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+<script src="https://anakjitu.dataklmsad903.site/vendor/jquery/jquery.min.js"></script>
+<script src="https://anakjitu.dataklmsad903.site/vendor/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<script src="https://anakjitu.dataklmsad903.site/js/custom.min.js?v=2"></script>
+<script type="text/javascript">
+        $('#open-right').on('click',function(){
+        $("#right-column").toggleClass("active");
+        $("#right-column li").toggleClass("active");
+        $(".overlay").toggleClass("show");
+    });
+    $('.overlay').on('click',function(){
+        $("#right-column").removeClass("active");
+        $("#right-column li").removeClass("active");
+        $(".overlay").removeClass("show");
+            });
+    $('.closebtn').on('click',function(){
+        $("#right-column").removeClass("active");
+        $("#right-column li").removeClass("active");
+        $(".overlay").removeClass("show");
+    });
+    $('.close-modal').on('click',function(){
+        $(".modal-info").remove();
+        $(".modal-backdrop").remove();
+    });
+    $(window).scroll(function (event) {
+        var scroll = $(window).scrollTop();
+        var element_position = $('#main_menu_outer_container').offset().top - 50;
+
+        if (scroll >= element_position) {
+            $('#main_menu_outer_container').addClass('active-menu-scroll');
+        }
+    });
+</script>
+        <script>
+        let usernameValid = false;
+        let passwordValid = false;
+        let passwordConfirmValid = false;
+        let emailValid = true;
+        let phoneValid = false;
+        let bankValid = false;
+        let bankAccountValid = false;
+        let bankAccountNameValid = false;
+
+        let checkUsernameTimeout;
+        let checkPhoneTimeout;
+        let checkBankAccountTimeout;
+        let checkEmailTimeout;
+
+        $(document).ready(function () {
+            $.ajax({
+                url: 'https://anakjitu.net/get-token',
+                type: "GET",
+                success: function (res) {
+                    $('input[name=_token]').val(res.token);
+                },
+                error: function (res) {
+                    toastr['error'](res.error);
+                }
+            });
+
+                            $.ajax({
+                    url: 'https://anakjitu.net/get-configuration-view?ref_id=3f8bfde3',
+                    type: "GET",
+                    success: function (data) {
+                        // if (data.redirect != null) {
+                        //     window.location.href = data.redirect;
+                        // }
+                        return true;
+                    },
+                    error: function (res) {
+                        console.log('Configuration check failed');
+                    }
+                });
+            
+            $('input[name="username"]').on('input', function () {
+                const username = $(this).val().trim();
+                const $input = $(this);
+                const $validation = $('.validation-username');
+                const $error = $('.error-username');
+
+                clearTimeout(checkUsernameTimeout);
+                usernameValid = false;
+                $error.html('').css('margin-top', '0');
+
+                if (username.length === 0) {
+                    $input.removeClass('success error');
+                    $validation.html('');
+                    return;
+                }
+
+                if (username.length < 6) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Username minimal 6 karakter</span>');
+                    return;
+                }
+
+                if (!/^[a-zA-Z0-9_]+$/.test(username)) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Username hanya boleh berisi huruf, angka, dan underscore</span>'
+                    );
+                    return;
+                }
+
+                                    $input.removeClass('success error');
+                    $validation.html(
+                        '<span class="checking-message"><span class="spinner"></span>Mengecek ketersediaan...</span>'
+                    );
+
+                    checkUsernameTimeout = setTimeout(function () {
+                        $.ajax({
+                            url: 'https://anakjitu.net/check-username',
+                            type: 'POST',
+                            data: {
+                                username: username,
+                                _token: $('input[name=_token]').val()
+                            },
+                            success: function (data) {
+                                if (data.available) {
+                                    $input.removeClass('error').addClass('success');
+                                    $validation.html(
+                                        '<span class="success-message">✓ Username tersedia</span>'
+                                    );
+                                    usernameValid = true;
+                                } else {
+                                    $input.removeClass('success').addClass('error');
+                                    $validation.html(
+                                        '<span style="color: red; font-size: 14px;">✗ Username sudah digunakan</span>'
+                                    );
+                                    usernameValid = false;
+                                }
+                            },
+                            error: function (xhr) {
+                                console.error('Error checking username:', xhr);
+                                $validation.html(
+                                    '<span style="color: red; font-size: 14px;">Terjadi kesalahan saat mengecek</span>'
+                                );
+                                usernameValid = false;
+                            }
+                        });
+                    }, 500);
+                                        });
+
+            $('input[name="password"]').on('input', function () {
+                const password = $(this).val();
+                const confirmPassword = $('input[name="password_confirm"]').val();
+                const $input = $(this);
+                const $error = $('.error-password');
+                const $validation = $('.validation-password');
+
+                passwordValid = false;
+                $error.html('').css('margin-top', '0');
+                $validation.html('');
+
+                if (password.length === 0) {
+                    $input.removeClass('success error');
+                    return;
+                }
+
+                if (password.length < 6) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Password minimal 6 karakter</span>');
+                    return;
+                }
+
+                $input.removeClass('error').addClass('success');
+                $validation.html('<span class="success-message">✓ Password valid</span>');
+                passwordValid = true;
+
+                if (confirmPassword.length > 0) {
+                    $('input[name="password_confirm"]').trigger('input');
+                }
+            });
+
+            $('input[name="password_confirm"]').on('input', function () {
+                const password = $('input[name="password"]').val();
+                const confirmPassword = $(this).val();
+                const $input = $(this);
+                const $error = $('.error-password_confirm');
+                const $validation = $('.validation-password_confirm');
+
+                passwordConfirmValid = false;
+                $error.html('').css('margin-top', '0');
+                $validation.html('');
+
+                if (confirmPassword.length === 0) {
+                    $input.removeClass('success error');
+                    return;
+                }
+
+                if (password !== confirmPassword) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Password tidak cocok</span>');
+                    return;
+                }
+
+                if (password === confirmPassword && password.length >= 6) {
+                    $input.removeClass('error').addClass('success');
+                    $validation.html('<span class="success-message">✓ Password cocok</span>');
+                    passwordConfirmValid = true;
+                }
+            });
+
+            $('#email').on('input', function() {
+                const email = $(this).val().trim();
+                const $input = $(this);
+                const $error = $('.error-email');
+                const $validation = $('.validation-email');
+
+                clearTimeout(checkEmailTimeout);
+                emailValid = true;
+                $error.html('').css('margin-top', '0');
+                $validation.html('');
+
+                if (email.length === 0) {
+                    $input.removeClass('success error');
+                    return;
+                }
+
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Format email tidak valid</span>');
+                    emailValid = false;
+                    return;
+                }
+
+                                    $input.removeClass('success error');
+                    $validation.html(
+                        '<span class="checking-message"><span class="spinner"></span>Mengecek ketersediaan...</span>'
+                    );
+
+                    checkEmailTimeout = setTimeout(function() {
+                        $.ajax({
+                            url: 'https://anakjitu.net/check-email',
+                            type: 'POST',
+                            data: {
+                                email: email,
+                                _token: $('input[name=_token]').val()
+                            },
+                            success: function(data) {
+                                if (data.available) {
+                                    $input.removeClass('error').addClass('success');
+                                    $validation.html(
+                                        '<span class="success-message">✓ Email tersedia</span>'
+                                    );
+                                    emailValid = true;
+                                } else {
+                                    $input.removeClass('success').addClass('error');
+                                    $validation.html(
+                                        '<span style="color: red; font-size: 14px;">✗ Email sudah terdaftar</span>'
+                                    );
+                                    emailValid = false;
+                                }
+                            },
+                            error: function(xhr) {
+                                console.error('Error checking email:', xhr);
+                                $validation.html(
+                                    '<span style="color: red; font-size: 14px;">Terjadi kesalahan saat mengecek</span>'
+                                );
+                                emailValid = false;
+                            }
+                        });
+                    }, 500);
+                            });
+
+            $('input[name="phone"]').on('input', function () {
+                const phone = $(this).val().trim();
+                const $input = $(this);
+                const $validation = $('.validation-phone');
+                const $error = $('.error-phone');
+
+                clearTimeout(checkPhoneTimeout);
+                phoneValid = false;
+                $error.html('').css('margin-top', '0');
+                $validation.html('');
+
+                if (phone.length === 0) {
+                    $input.removeClass('success error');
+                    return;
+                }
+
+                if (phone.length < 10 || phone.length > 13) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Nomor HP harus 10-13 digit</span>');
+                    return;
+                }
+
+                if (!phone.startsWith('08')) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Nomor HP harus diawali 08</span>');
+                    return;
+                }
+
+                                    $input.removeClass('success error');
+                    $validation.html(
+                        '<span class="checking-message"><span class="spinner"></span>Mengecek ketersediaan...</span>'
+                    );
+
+                    checkPhoneTimeout = setTimeout(function () {
+                        $.ajax({
+                            url: 'https://anakjitu.net/check-phone',
+                            type: 'POST',
+                            data: {
+                                phone: phone,
+                                _token: $('input[name=_token]').val()
+                            },
+                            success: function (data) {
+                                if (data.available) {
+                                    $input.removeClass('error').addClass('success');
+                                    $validation.html(
+                                        '<span class="success-message">✓ Nomor HP tersedia</span>'
+                                    );
+                                    phoneValid = true;
+                                } else {
+                                    $input.removeClass('success').addClass('error');
+                                    $validation.html(
+                                        '<span style="color: red; font-size: 14px;">✗ Nomor HP sudah terdaftar</span>'
+                                    );
+                                    phoneValid = false;
+                                }
+                            },
+                            error: function (xhr) {
+                                console.error('Error checking phone:', xhr);
+                                $validation.html(
+                                    '<span style="color: red; font-size: 14px;">Terjadi kesalahan saat mengecek</span>'
+                                );
+                                phoneValid = false;
+                            }
+                        });
+                    }, 500);
+                                        });
+
+            $('select[name="bank_lists_id"]').on('change', function () {
+                const bankId = $(this).val();
+                const $select = $(this);
+                const $error = $('.error-bank_lists_id');
+                const $validation = $('.validation-bank_lists_id');
+
+                bankValid = false;
+                $error.html('').css('margin-top', '0');
+                $validation.html('');
+
+                if (bankId === '') {
+                    $select.removeClass('success error');
+                    return;
+                }
+
+                $select.removeClass('error').addClass('success');
+                bankValid = true;
+            });
+
+            $('input[name="bank_account_number"]').on('input', function () {
+                const bankAccount = $(this).val().trim();
+                const $input = $(this);
+                const $validation = $('.validation-bank-account');
+                const $error = $('.error-bank_account_number');
+
+                clearTimeout(checkBankAccountTimeout);
+                bankAccountValid = false;
+                $error.html('').css('margin-top', '0');
+                $validation.html('');
+
+                if (bankAccount.length === 0) {
+                    $input.removeClass('success error');
+                    return;
+                }
+
+                if (bankAccount.length < 10) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Nomor rekening minimal 10 digit</span>'
+                    );
+                    return;
+                }
+
+                                    $input.removeClass('success error');
+                    $validation.html(
+                        '<span class="checking-message"><span class="spinner"></span>Mengecek ketersediaan...</span>'
+                    );
+
+                    checkBankAccountTimeout = setTimeout(function () {
+                        $.ajax({
+                            url: 'https://anakjitu.net/check-bank-account',
+                            type: 'POST',
+                            data: {
+                                bank_account_number: bankAccount,
+                                _token: $('input[name=_token]').val()
+                            },
+                            success: function (data) {
+                                if (data.available) {
+                                    $input.removeClass('error').addClass('success');
+                                    $validation.html(
+                                        '<span class="success-message">✓ Nomor rekening tersedia</span>'
+                                    );
+                                    bankAccountValid = true;
+                                } else {
+                                    $input.removeClass('success').addClass('error');
+                                    $validation.html(
+                                        '<span style="color: red; font-size: 14px;">✗ Nomor rekening sudah terdaftar</span>'
+                                    );
+                                    bankAccountValid = false;
+                                }
+                            },
+                            error: function (xhr) {
+                                console.error('Error checking bank account:', xhr);
+                                $validation.html(
+                                    '<span style="color: red; font-size: 14px;">Terjadi kesalahan saat mengecek</span>'
+                                );
+                                bankAccountValid = false;
+                            }
+                        });
+                    }, 500);
+                                        });
+
+            $('input[name="bank_account_name"]').on('input', function () {
+                const bankAccountName = $(this).val().trim();
+                const $input = $(this);
+                const $error = $('.error-bank_account_name');
+                const $validation = $('.validation-bank_account_name');
+
+                bankAccountNameValid = false;
+                $error.html('').css('margin-top', '0');
+                $validation.html('');
+
+                this.value = this.value
+                    .replace(/[^\p{L}\s]+/gu, '')
+                    .replace(/\s{2,}/g, ' ')
+                    .trimStart();
+
+                if (bankAccountName.length === 0) {
+                    $input.removeClass('success error');
+                    return;
+                }
+
+                if (bankAccountName.length < 3) {
+                    $input.removeClass('success').addClass('error');
+                    $validation.html(
+                        '<span style="color: red; font-size: 14px;">Nama rekening minimal 3 karakter</span>'
+                    );
+                    return;
+                }
+
+                $input.removeClass('error').addClass('success');
+                $validation.html('<span class="success-message">✓ Nama rekening valid</span>');
+                bankAccountNameValid = true;
+            });
+
+            $(document).on('input', 'input[name="phone"], input[name="bank_account_number"]', function () {
+                this.value = this.value.replace(/\D+/g, '');
+            });
+        });
+
+        $(document).on('click', '.submit', function (e) {
+            e.preventDefault();
+            passValidation = 0;
+            var values = $('.form-register').serialize();
+
+            $.ajax({
+                url: "https://anakjitu.net/check-validation",
+                type: "post",
+                data: values,
+                success: function (res) {
+                    $.each(res, function (key, value) {
+                        if (value == '') {
+                            $('.error-' + key).html('').css('margin-top', '0');
+                        } else {
+                            passValidation = 1;
+                            $('.error-' + key).html(value).css('margin-top', '6px');
+                        }
+                    });
+                    if (passValidation == 1) {
+                                                    document.getElementById('captchaCode').src = '/captcha/mobile?' + Math
+                                .random()
+                            $('input[name=captcha]').val('');
+                                                        } else {
+                        $('.form-register').submit();
+                    }
+                },
+                error: function (jqXHR, textStatus, errorThrown) {
+                    console.log(textStatus, errorThrown);
+                }
+            });
+        });
+
+        $('<style>')
+            .text(`
+                                .form-control.success {
+                                    border-color: #28a745 !important;
+                                }
+                                .form-control.error {
+                                    border-color: #dc3545 !important;
+                                }
+                                .success-message {
+                                    color: #28a745;
+                                    font-size: 14px;
+                                }
+                                .checking-message {
+                                    color: #ffc107;
+                                    font-size: 14px;
+                                }
+                                .spinner {
+                                    display: inline-block;
+                                    width: 12px;
+                                    height: 12px;
+                                    border: 2px solid #ffc107;
+                                    border-top-color: transparent;
+                                    border-radius: 50%;
+                                    animation: spin 0.8s linear infinite;
+                                    margin-right: 5px;
+                                }
+                                @keyframes  spin {
+                                    to { transform: rotate(360deg); }
+                                }
+                            `)
+            .appendTo('head');
+
+        $(document).on('input', 'input[name="phone"], input[name="bank_account_number"]', function () {
+            this.value = this.value.replace(/\D+/g, '');
+        });
+
+        $(document).on('input', 'input[name="bank_account_name"]', function () {
+            this.value = this.value
+                .replace(/[^\p{L}\s]+/gu, '')
+                .replace(/\s{2,}/g, ' ')
+                .trimStart();
+        });
+    </script>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"f416dcfb9ab443bf907466499a815b01","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
